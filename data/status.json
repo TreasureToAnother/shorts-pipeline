@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-29T18:37:34Z"
+    "status": "done",
+    "message": "generated: His words cut deeper than the broken glass",
+    "updated_at": "2026-11-29T18:38:09Z"
   },
   "video_agent": {
     "status": "idle",
