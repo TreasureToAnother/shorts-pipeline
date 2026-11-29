@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-29T19:38:13Z"
+    "status": "done",
+    "message": "generated: I stood at the altar, beaming with pride as my best friend exchanged vows with h",
+    "updated_at": "2026-11-29T19:38:41Z"
   },
   "video_agent": {
     "status": "idle",
