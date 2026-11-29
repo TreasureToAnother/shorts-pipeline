@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-29T16:54:22Z"
+    "status": "done",
+    "message": "generated: I poured the last of the coffee into the customer's cup, my eyes locking onto th",
+    "updated_at": "2026-11-29T16:54:59Z"
   },
   "video_agent": {
     "status": "idle",
