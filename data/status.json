@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-30T21:11:54Z"
+    "status": "done",
+    "message": "generated: She wasn't my roommate, she was the reason he betrayed me \ud83d\udc94",
+    "updated_at": "2026-11-30T21:12:30Z"
   },
   "video_agent": {
     "status": "idle",
