@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-30T23:15:36Z"
+    "status": "done",
+    "message": "generated: I thought I'd found him - the one to break my heart.",
+    "updated_at": "2026-11-30T23:16:14Z"
   },
   "video_agent": {
     "status": "idle",
