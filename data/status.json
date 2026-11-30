@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-11-30T22:14:37Z"
+    "status": "done",
+    "message": "generated: I thought my photographer crush was genuine, but then he mentioned Emma\" \ud83d\udc94 #POV",
+    "updated_at": "2026-11-30T22:15:03Z"
   },
   "video_agent": {
     "status": "idle",
