@@ -5,9 +5,9 @@
     "updated_at": "2026-12-01T00:30:57Z"
   },
   "video_agent": {
-    "status": "idle",
-    "message": "",
-    "updated_at": null
+    "status": "running",
+    "message": "assembling scenes",
+    "updated_at": "2026-12-01T00:30:58Z"
   },
   "upload_agent": {
     "status": "idle",
