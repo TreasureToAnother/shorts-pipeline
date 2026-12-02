@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-12-02T07:42:28Z"
+    "status": "done",
+    "message": "generated: Text from my best friend that changed everything \ud83d\udc94\" #BetrayalAlert",
+    "updated_at": "2026-12-02T07:42:54Z"
   },
   "video_agent": {
     "status": "idle",
