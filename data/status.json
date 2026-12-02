@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-12-02T05:41:26Z"
+    "status": "done",
+    "message": "generated: I've been crushing on him for what feels like forever, but I've been too afraid ",
+    "updated_at": "2026-12-02T05:42:15Z"
   },
   "video_agent": {
     "status": "idle",
