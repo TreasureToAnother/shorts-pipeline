@@ -1,8 +1,7 @@
 name: Update Channel Analytics
 
 on:
-  schedule:
-    - cron: "7 * * * *"  # every hour
+  # Schedule removed: project retired. Can still be run by hand.
   workflow_dispatch: {}
 
 permissions:
