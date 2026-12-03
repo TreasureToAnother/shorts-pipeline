@@ -1,8 +1,8 @@
 {
   "script_agent": {
-    "status": "running",
-    "message": "generating story time script",
-    "updated_at": "2026-12-03T10:07:43Z"
+    "status": "done",
+    "message": "generated: I poured the perfect cup of coffee, watching as my boyfriend, Alex, took a sip a",
+    "updated_at": "2026-12-03T10:08:19Z"
   },
   "video_agent": {
     "status": "idle",
